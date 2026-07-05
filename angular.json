@@ -1,0 +1,19 @@
+{ "$schema": "./node_modules/@angular/cli/lib/config/schema.json", "version": 1,
+  "projects": { "employee-manager": { "projectType": "application", "root": "", "sourceRoot": "src", "prefix": "app",
+    "architect": { "build": { "builder": "@angular-devkit/build-angular:application", "options": { "outputPath": "dist/employee-manager", "index": "src/index.html", "browser": "src/main.ts", "tsConfig": "tsconfig.app.json", "styles": ["src/styles.css"] } },
+    "serve": {
+      "builder": "@angular-devkit/build-angular:dev-server",
+      "configurations": {
+        "development": {
+          "buildTarget": "employee-manager:build"
+        }
+      },
+      "defaultConfiguration": "development"
+    }
+  }
+}
+},
+"cli": {
+"analytics": "c1188de8-b876-427b-870e-d994d114698b"
+}
+}
